@@ -8,7 +8,7 @@ logic rst = 0;
 
 //Inputs from Task 3
 logic [7:0] pixel_in = 0;
-logic [7:0] task_if_in = 0;
+logic [7:0] task_id_in = 0;
 logic [1:0] priority_in = 0;
 logic data_valid = 0;
 
