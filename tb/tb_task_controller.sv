@@ -91,7 +91,7 @@ module tb_task_controller;
         rst = 1'b0;
 
         #1;
-        $finish; // End simulation after Test 1
+      
 
 
         // Test 2: Accept and Start a Normal Task
@@ -681,6 +681,7 @@ module tb_task_controller;
         $display("PASS: Complete Task Interruption and Resume");
 
 
+$finish;
 
     end
 
